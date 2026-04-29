@@ -1,0 +1,6 @@
+{
+  "name": "SmartPark SST",
+  "description": "Parking lot occupancy management system with visual floorplan editor, space assignment, and peer-to-peer spot sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
